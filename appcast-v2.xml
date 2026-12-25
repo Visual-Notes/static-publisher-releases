@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
 <channel><title>Static Publisher</title><sparkle:bundleIdentifier>at.visual-notes.static-publisher.alpha</sparkle:bundleIdentifier>
-<item><title>Static Publisher 0.9.8</title>
-<pubDate>Fri, 25 Dec 2026 20:55:13 GMT</pubDate>
-<sparkle:version>9018</sparkle:version>
-<sparkle:shortVersionString>0.9.8</sparkle:shortVersionString>
+<item><title>Static Publisher 0.9.9</title>
+<pubDate>Fri, 25 Dec 2026 21:03:42 GMT</pubDate>
+<sparkle:version>9019</sparkle:version>
+<sparkle:shortVersionString>0.9.9</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-<description>Testupdate für die Aktualisierung über GitHub. Funktionen und Projektformat bleiben unverändert.</description>
-<enclosure url="https://raw.githubusercontent.com/Visual-Notes/static-publisher-releases/main/Static-Publisher-0.9.8.zip" length="6906066" type="application/octet-stream" sparkle:edSignature="qKq/P1m65pvP9/jr2ENUcLe8J9UIdIqjS61U2gndrXz3cTbbOHTj267Hq9u0+8ZD2JDTa5gSYjMvkkbWfa85AQ=="/>
+<description>Bei aktivierter automatischer Suche prüft Static Publisher bei jedem Programmstart und weiterhin regelmäßig im Hintergrund, ob Updates verfügbar sind.</description>
+<enclosure url="https://raw.githubusercontent.com/Visual-Notes/static-publisher-releases/main/Static-Publisher-0.9.9.zip" length="6906498" type="application/octet-stream" sparkle:edSignature="Dqlw4TEdwy+7iQDtDMfmtUIMGakgrmXdn5i1U2wdmUyj6g1buFwmIQlq0J512LRt2P/KE1qQVX+xGuopX5XdAw=="/>
 </item></channel></rss>
 <!-- sparkle-signatures:
-edSignature: i3CMh/CGwCQm0un2GbJe15G8HT4ONbkZzU/s9sIq0HlElCZb8weKKbCUlxX+lOA2hFMWyOz5gOw2Msph8KnkBQ==
-length: 956
+edSignature: Fe565T+eyNCZaFdgriI+Sc8Hbm49zGeWAot3S+kbB3cVNhICGumNYzs4B0wqZeKGkfh98tXiVJlbtLA35kTQDw==
+length: 1011
 -->
