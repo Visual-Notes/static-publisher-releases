@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
 <channel><title>Static Publisher</title><sparkle:bundleIdentifier>at.visual-notes.static-publisher.alpha</sparkle:bundleIdentifier>
-<item><title>Static Publisher 0.9.10</title>
-<pubDate>Fri, 25 Dec 2026 21:15:42 GMT</pubDate>
-<sparkle:version>9020</sparkle:version>
-<sparkle:shortVersionString>0.9.10</sparkle:shortVersionString>
+<item><title>Static Publisher 0.9.11</title>
+<pubDate>Fri, 25 Dec 2026 21:45:43 GMT</pubDate>
+<sparkle:version>9022</sparkle:version>
+<sparkle:shortVersionString>0.9.11</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
 <description>Nach dem ersten Upload überträgt die App nur neue oder geänderte Dateien. Unter FTP-Zugänge kannst du auch die gesamte Website erneut hochladen.</description>
-<enclosure url="https://raw.githubusercontent.com/Visual-Notes/static-publisher-releases/main/Static-Publisher-0.9.10.zip" length="6928228" type="application/octet-stream" sparkle:edSignature="Xy4Pcj3nXbtaDeF3ZHh1QtkyY+GlWUowYH646ayEg0Qxoh8ISiPUG1LC2cfULIItFyho8oF+D6ZvaNlABqL6Cg=="/>
+<enclosure url="https://raw.githubusercontent.com/Visual-Notes/static-publisher-releases/main/Static-Publisher-0.9.11.zip" length="6929584" type="application/octet-stream" sparkle:edSignature="WUt4lPg6UVcCj5YDMqY6A/jKDX/iG43s7bVOM8m+JQdopZrzbCdyWyzbG8/aFc6aOTiUEzwMlYBBzEFs04uJAQ=="/>
 </item></channel></rss>
 <!-- sparkle-signatures:
-edSignature: ytWz2sIIcZThk8qqpsvZ6SiDdZnNlkJqZmyUaUZgU7liKZnP4jQvEUxnbnd9bq7U15iP6yskGFluOi1aKTvDCw==
+edSignature: RORTO4ahRzrxFkZBheibQ9or/w2UJ2CFG+NmIvj8xHmAoXCF/LI2nR5a7H9D6wZNgc7IYss83AGFcx1+4kXFBg==
 length: 1008
 -->
