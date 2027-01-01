@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
 <channel><title>Static Publisher</title><sparkle:bundleIdentifier>at.visual-notes.static-publisher.alpha</sparkle:bundleIdentifier>
-<item><title>Static Publisher 0.9.33</title>
-<pubDate>Fri, 01 Jan 2027 09:25:00 GMT</pubDate>
-<sparkle:version>9044</sparkle:version>
-<sparkle:shortVersionString>0.9.33</sparkle:shortVersionString>
+<item><title>Static Publisher 0.9.34</title>
+<pubDate>Fri, 01 Jan 2027 10:14:39 GMT</pubDate>
+<sparkle:version>9045</sparkle:version>
+<sparkle:shortVersionString>0.9.34</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-<description>Neu sind flexible Layout-Blöcke, dynamische Menüs mit Menügruppen und Mega-Menü, PHP-Zugriffsschutz, die Demo-Website Studio Karo und Einstellungen für das Startfenster. Verbesserungen bei Galerien, Lightbox, Bedienung und Website-Upload.</description>
-<enclosure url="https://raw.githubusercontent.com/Visual-Notes/static-publisher-releases/main/Static-Publisher-0.9.33.zip" length="8266010" type="application/octet-stream" sparkle:edSignature="F6sdD8iHzJ8EqasK7BXFacr5sMQoX1NOn2hC9nOhFAEZNEn+pyp/F5t7rS5rUL2DGLl+2B0E94HegNrXZkQEAg=="/>
+<description>Buttons unterstützen Icons vor und nach dem Text. Für Buttons und Textblöcke stehen eine SVG-Bibliothek und eigene SVG-Dateien zur Verfügung. Bearbeitungsfenster lassen sich verschieben. Die Abschnittsmarkierung und die Bildvorschau der Demo-Website wurden korrigiert.</description>
+<enclosure url="https://raw.githubusercontent.com/Visual-Notes/static-publisher-releases/main/Static-Publisher-0.9.34.zip" length="8270561" type="application/octet-stream" sparkle:edSignature="26gZVCvAkxhUd2bHg8IzRp7PmhVUKNT8DBuaJHBPYcjaC534HEgzlJ/dVARoZLJn7cxHwZw89Jg7J9KqODUDDQ=="/>
 </item></channel></rss>
 <!-- sparkle-signatures:
-edSignature: fELA8Sr9QSh+/UIjPtflaef1S82axwxFiXReDLmQ+/d1NejU0MBodXce5SOrC+g2+dAFmQ9v5rwVpMop5GxqDg==
-length: 1103
+edSignature: 0+2As37P/ZQxrjDiiz3mqvx8x24BbZDe5gN1MmIC0tnJeKRr9tO6vTVzEV3dL28ODMKBozjGP9FKLKCD6JsiAQ==
+length: 1132
 -->
